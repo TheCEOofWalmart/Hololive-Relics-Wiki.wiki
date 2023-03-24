@@ -219,7 +219,7 @@ Balance Change / Bugfix History:
 
 ***
 
-![Omega's Katana](https://imgur.com/I5XGMvg.png)**-Omega's Katana (Omegaα)-**
+![Omega's Katana](https://imgur.com/I5XGMvg.png) **-Omega's Katana (Omegaα)-**
 
 Weapon Stats:
 * Attack: 11.5
