@@ -4,3 +4,4 @@
 
 # Relics List
 ### [Weapon Relics](https://github.com/TheCEOofWalmart/Hololive-Relics-Wiki/wiki/Weapon-Relics)
+### [Armor Relics](https://github.com/TheCEOofWalmart/Hololive-Relics-Wiki/wiki/Armor-Relics)
