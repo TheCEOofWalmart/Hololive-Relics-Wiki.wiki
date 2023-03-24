@@ -28,3 +28,19 @@ Balance Change / Bugfix History:
 * 7.0.0
   * Enemies are no longer damaged throughout the slash, now instead only at the start.
   * Slash damage is no longer affected by user movespeed, only bleed time
+
+***
+
+![Suisei's Axe](https://imgur.com/O3CwPIp.png) **-Suisei's Axe-**
+
+Weapon Stats:
+* Attack: 6
+* Attack Speed: 0.9
+* Durability: 400
+
+Suisei's Axe is a strong support tool that cripples enemies it hits. Enemies hit by the axe are given the Crippled effect for 6 seconds. Attacking an enemy with this effect gives the target Slowness 3 and Weakness 1 for 2.5 seconds. This means the axe is great at helping take out fast enemies, as once they have the Crippled effect from the axe, any hit will make them a much easier target to take down.
+
+
+Trivia:
+* This is one of the five relics that have been in the mod since 1.0.0
+* This relic used to behave completely differently, requiring
