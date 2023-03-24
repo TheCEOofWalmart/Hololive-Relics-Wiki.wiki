@@ -16,6 +16,7 @@ Asacoco Rush Bonus: Horizontal velocity multiplier increases from 4 -> 5 times.
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
 * The katana was based upon Ayame's rendition in the original Hololive Alternative teaser
+* For obvious reasons, this item cannot be used with elytra
 
 Balance Change / Bugfix History:
 * 1.1.0
