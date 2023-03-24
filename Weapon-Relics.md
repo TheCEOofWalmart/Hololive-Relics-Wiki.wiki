@@ -205,7 +205,11 @@ Weapon Stats:
 * Ability Cooldown (Grounded): 30s
 * Ability Cooldown (Elytra): 10s + 2.5s per continuous use
 
-Kiara's sword is a great weapon for offense, giving you an area of effect ability when right clicked. 
+Kiara's Sword is a great weapon for offense, giving you an area of effect ability when right clicked. After a few seconds of being slowed, the user will then let out a burst of flames, igniting any targets in the area. The area of effect and burn duration increases as the user's health decreases. if the user was under half health, anything in the area will be given Slowness 2 and Weakness 1 for 5 seconds. This ability has a 30 second cooldown and can be cancelled by swapping off of the sword, though this inflicts a 5 second cooldown before the ability can be started again.
+
+Kiara's Sword can also be used while elytra flying, giving the player a boost, multiplying their current horizontal velocity by a small amount and giving them a little bit of extra height. This ability starts with a 10 second cooldown, but the cooldown increases by 2.5 seconds for each use and the boost it gives weakens. These downsides will reset when the user finally lands on the ground again.
+
+Obtaining Kiara's sword requires taking a total of 250 damage (not in one attack) while a Phoenix Feather is in your offhand.
 
 Asacoco Rush Bonus: Max grounded ability range in increased by 50%
 
