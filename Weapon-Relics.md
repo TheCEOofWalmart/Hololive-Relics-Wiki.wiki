@@ -40,7 +40,10 @@ Weapon Stats:
 
 Suisei's Axe is a strong support tool that cripples enemies it hits. Enemies hit by the axe are given the Crippled effect for 6 seconds. Attacking an enemy with this effect gives the target Slowness 3 and Weakness 1 for 2.5 seconds. This means the axe is great at helping take out fast enemies, as once they have the Crippled effect from the axe, any hit will make them a much easier target to take down.
 
+Asacoco Rush Bonus: Crippled effect duration increased from 6 -> 9 seconds.
 
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
-* This relic used to behave completely differently, requiring
+* This relic used to behave completely differently, requiring continuous hits without being put away to gain increased damage. This effect was removed in 7.0.0 where the relic was reworked to its current iteration.
+
+Balance Change / Bugfix History:
