@@ -112,3 +112,12 @@ Balance Change / Bugfix History:
   * Replaced the dragon's breath in the dagger's recipe with an amethyst shard
 
 ***
+
+![Towa's Pitchfork](https://imgur.com/HFFJ6dg.png) **-Towa's Pitchfork-**
+
+Weapon Stats:
+* (Melee) Attack: 4.5
+* Attack Speed: 1.6
+* Ammo: 13
+
+Towa's Pitchfork is a special weapon that only has 13 uses at a time. Hitting an enemy will give it the effect Devil Link for 13 seconds. When a mob with Devil Link is attacked, other mobs with Devil Link will take the same damage, provided they are within 10 blocks of the enemy that got hit. Towa's Pitchfork will never break, instead recovering durability when in the nether or while in a hot biome (Desert or Badlands), though it will recover uses faster in the Nether.
