@@ -11,7 +11,7 @@ Weapon Stats:
 
 Ayame's Katana is an extremely powerful movement tool. While it is not the strongest attack-wise, it more than makes up for it with it's ability to make slashing leaps forwards. Right clicking with this katana will multiply the user's horizontal (x and z) velocity by 4 times. This sword will also give a boost to vertical movement depending on how far up or down the player is looking. Looking upwards will give an upwards boost while looking downwards will give a downwards boost. When slashing forward, any enemies in the immediate vicinity will be dealt damage and be given a bleeding effect. The bleed time depends on how fast the user was moving.
 
-Asacoco Rush Bonus: Horizontal velocity multiplier increased from 4 -> 5 times
+Asacoco Rush Bonus: Horizontal velocity multiplier increases from 4 -> 5 times.
 
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
@@ -49,7 +49,7 @@ This item relies on two crafting recipes. Comet metal shards are obtained from m
 ![Axe Head Recipe](https://imgur.com/GAEZxJ3.png)
 ![Axe Recipe](https://imgur.com/CR6mLwQ.png)
 
-Asacoco Rush Bonus: Crippled effect duration increased from 6 -> 9 seconds.
+Asacoco Rush Bonus: Crippled effect duration increases from 6 -> 9 seconds.
 
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
@@ -78,6 +78,8 @@ Weapon Stats:
 Calliope's Scythe is a strong weapon that can be very powerful when you know how to use it. Killing enemies with this weapon harvests their souls, up to 30 max. At the cost of 15 souls, you can become invisible and intangible for 10 seconds, becoming faster and jumping higher during the duration. Calliope's scythe itself will be replaced by a phantom form of itself during this time, dealing much less damage, but allowing you to attack while intangible. Swapping off of the phantom scythe will end this ability early.
 
 When found in the world, Calliope's scythe needs a special item to become obtainable. You must craft the Soul Dagger (see next relic entry) and kill 50 mobs with it to unseal Calliope's Scythe.
+
+Asacoco Rush Bonus: Increases intangibility duration from 10 -> 12 seconds.
 
 Trivia:
 * This relic was added in 2.0.0
@@ -108,3 +110,5 @@ Balance Change / Bugfix History:
   * Reduced durability from 2000 -> 195
   * Reduced damage from 5 -> 4.5
   * Replaced the dragon's breath in the dagger's recipe with an amethyst shard
+
+***
