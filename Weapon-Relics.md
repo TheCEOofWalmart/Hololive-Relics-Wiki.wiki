@@ -242,6 +242,8 @@ Omega's Katana is a powerful post-dragon weapon that can easily cut through cond
 
 Obtaining this sword requires purchasing a rune piece from each of the other 5 council pillars and crafting them together with a bottle of dragon's breath to create Omega's Rune (installed like the other council members).
 
+![Omega Rune Recipe](https://imgur.com/KatWris.png)
+
 Trivia:
 * This relic was added in 5.0.0
 * The item is not called Omegaα's Katana because Minecraft does not support the 'α' character
