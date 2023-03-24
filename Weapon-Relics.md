@@ -216,3 +216,17 @@ Balance Change / Bugfix History:
 * 7.0.0
   * Removed explosion effect of activated ability when user is under half health
   * Targets are now given Weakness 2 and Slowness 1 for 5 seconds if the user was under half health
+
+***
+
+**-Omega's Katana-**
+
+Trivia:
+* This relic was added in 4.0.0
+
+Balance Change / Bugfix History:
+* 4.0.0
+  * Gave "Kris" the unique enchantment 'Curse of Frailty'
+* 7.0.0
+  * Reduced attack speed from 1.6 -> 0.7
+  * Increased damage 10 -> 11
