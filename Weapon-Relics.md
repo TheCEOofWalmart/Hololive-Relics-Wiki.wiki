@@ -30,7 +30,7 @@ Balance Change / Bugfix History:
   * Max Durability decreased from 1560 -> 550
   * Slash durability penalty is no longer immune to unbreaking
 * 7.0.0
-  * Enemies are no longer damaged throughout the slash, now instead only at the start.
+  * Enemies are no longer damaged throughout the slash, now instead only at the start
   * Slash damage is no longer affected by user movespeed, only bleed time
 
 ***
@@ -59,11 +59,11 @@ Trivia:
 Balance Change / Bugfix History:
 **Note: some of these balance changes refer to an old version of this item.**
 * 3.0.0
-  * Fixed an issue where ramped damage would show as being 4 damage behind what it was actually doing.
+  * Fixed an issue where ramped damage would show as being 4 damage behind what it was actually doing
 * 6.1.0
   * Fixed an issue where the grace period timer to put the axe back in the main hand to avoid losing damage bonus wouldn't reset
 * 7.0.0
-  * Reworked Suisei's Axe to its current form.
+  * Reworked Suisei's Axe to its current form
 
 ***
 
@@ -120,4 +120,44 @@ Weapon Stats:
 * Attack Speed: 1.6
 * Ammo: 13
 
-Towa's Pitchfork is a special weapon that only has 13 uses at a time. Hitting an enemy will give it the effect Devil Link for 13 seconds. When a mob with Devil Link is attacked, other mobs with Devil Link will take the same damage, provided they are within 10 blocks of the enemy that got hit. Towa's Pitchfork will never break, instead recovering durability when in the nether or while in a hot biome (Desert or Badlands), though it will recover uses faster in the Nether.
+Towa's Pitchfork is a special weapon that only has 13 uses at a time. Hitting an enemy will give it the effect Devil Link for 13 seconds. When a mob with Devil Link is attacked, other mobs with Devil Link will take the same damage, provided they are within 10 blocks of the enemy that got hit. Towa's Pitchfork will never break, instead recovering durability when in the nether or while in a hot biome (Desert or Badlands), though it will recover uses faster in the Nether. This item gains an enchantment glint when it is under the conditions where it can recover durability.
+
+Asacoco Rush Bonus: Increases duration of Devil Link on targets from 13 -> 20 seconds.
+
+Trivia:
+* This relic was added in 3.0.0
+* This relic is has received the most reworks out of any relic, having 2 full reworks since its addition
+
+Balance Change / Bugfix History:
+**Note: some of these balance changes refer to an old version of this item.**
+* 5.0.0
+  * Towa's Pitchfork no longer sets enemies on fire, instead giving them an effect that increases damage taken by 60%
+  * Towa's Pitchfork can now regain durability outside of the Nether in the Overworld's hot biomes, though at a reduced speed
+* 7.0.0
+  * Decreased projectile damage
+  * Reworked the Towa's Pitchfork to its current form
+
+***
+
+!["Kris"](https://imgur.com/L73rizB.png) **-"Kris" (Anya)-**
+
+Weapon Stats:
+* Attack: 6
+* Attack Speed: 2
+* Durability: 31
+
+"Kris" is name of the dagger Anya once was. This is an extremely powerful weapon only kept in check by its abysmal durability. When the dagger breaks or when thrown out, it will wait for a moment before turning into Anya, who will then rest. Anya will recover 1 durability for "Kris" every 6 seconds while sleeping. Once she is at full durability, getting close to her will cause her to turn back into her dagger form so that you can pick her up again.
+
+Kris has a unique enchantment called Curse of Frailty that makes it unable to gain Unbreaking or Mending.
+
+Asacoco Rush Bonus: Makes "Kris" unable to lose durability.
+
+Trivia:
+* This relic was added in 3.0.0
+* "Kris" did not have it's unique curse in 3.0.0, meaning it was possible to give it Unbreaking and Mending in that update
+
+Balance Change / Bugfix History:
+* 4.0.0
+  * Gave "Kris" the unique enchantment 'Curse of Frailty'
+* 7.0.0
+  * Anya now only reverts to "Kris" if a player is nearby
