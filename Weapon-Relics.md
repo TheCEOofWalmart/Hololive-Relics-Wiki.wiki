@@ -8,10 +8,13 @@ Weapon Stats:
 * Attack: 5.5
 * Attack Speed: 1.6
 * Durability: 550
+* Ability Cooldown: 2.25s
 
 Ayame's Katana is an extremely powerful movement tool. While it is not the strongest attack-wise, it more than makes up for it with it's ability to make slashing leaps forwards. Right clicking with this katana will multiply the user's horizontal (x and z) velocity by 4 times. This sword will also give a boost to vertical movement depending on how far up or down the player is looking. Looking upwards will give an upwards boost while looking downwards will give a downwards boost. When slashing forward, any enemies in the immediate vicinity will be dealt damage and be given a bleeding effect. The bleed time depends on how fast the user was moving.
 
-Asacoco Rush Bonus: Horizontal velocity multiplier increases from 4 -> 5 times.
+If Shion's Step Spell is also being held, both it and Ayame's Katana will have decreased effectiveness, though together they will be slightly more effective than either on their own.
+
+Asacoco Rush Bonus: Horizontal velocity multiplier increases from 4 -> 5 times. Vertical boost increases by 20%.
 
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
@@ -75,6 +78,7 @@ Weapon Stats:
 * Attack (Phantom Form): 5
 * Attack Speed: 1.2
 * Durability: 1000
+* Ability Cost: 15 Souls
 
 Calliope's Scythe is a strong weapon that can be very powerful when you know how to use it. Killing enemies with this weapon harvests their souls, up to 30 max. At the cost of 15 souls, you can become invisible and intangible for 10 seconds, becoming faster and jumping higher during the duration. Calliope's scythe itself will be replaced by a phantom form of itself during this time, dealing much less damage, but allowing you to attack while intangible. Swapping off of the phantom scythe will end this ability early.
 
@@ -120,7 +124,7 @@ Weapon Stats:
 * (Melee) Attack: 4.5
 * Attack Speed: 1.6
 * Use Cooldown: 1.5s
-* Ammo: 13
+* Ammo: 13 (Can be refilled)
 
 Towa's Pitchfork is a special weapon that only has 13 uses at a time. Hitting an enemy will give it the effect Devil Link for 13 seconds. When a mob with Devil Link is attacked, other mobs with Devil Link will take the same damage, provided they are within 10 blocks of the enemy that got hit. Towa's Pitchfork will never break, instead recovering durability when in the nether or while in a hot biome (Desert or Badlands), though it will recover uses faster in the Nether. This item gains an enchantment glint when it is under the conditions where it can recover durability.
 
@@ -191,6 +195,12 @@ Balance Change / Bugfix History:
 ***
 
 ![Kiara's Sword](https://imgur.com/oBgEc6a.png)**-Kiara's Sword-**
+
+Weapon Stats:
+* Attack: 7
+* Attack Speed: 1.7
+* Durability: 502
+* Ability Cooldown (Grounded): 
 
 Asacoco Rush Bonus: Max grounded ability range in increased by 50%
 
