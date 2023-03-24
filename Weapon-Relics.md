@@ -184,7 +184,7 @@ The Usada Launcher (courtesy of Usada Construction), is a powerful weapon that f
 
 If you'd like to know the recipe for rockets, here it is:
 
-![Usada Rocket Recipe](https://imgur.com/rl6v0Xe.png)
+![Usada Rocket Recipe](https://imgur.com/qG1FmXY.png)
 
 Trivia:
 * This relic was added in 4.0.0
@@ -193,6 +193,9 @@ Trivia:
 Balance Change / Bugfix History:
 * 6.0.0
   * Increased number of Usada Rockets crafted at a time from 3 -> 8
+    * Replaced three of the iron ingots 
+* 7.0.0
+  * Reduced number of Usada Rockets crafted at a time from 8 -> 5
 
 ***
 
