@@ -10,7 +10,7 @@ Weapon Stats:
 * Durability: 550
 * Ability Cooldown: 2.25s
 
-Ayame's Katana is an extremely powerful movement tool. While it is not the strongest attack-wise, it more than makes up for it with it's ability to make slashing leaps forwards. Right clicking with this katana will multiply the user's horizontal (x and z) velocity by 4 times. This sword will also give a boost to vertical movement depending on how far up or down the player is looking. Looking upwards will give an upwards boost while looking downwards will give a downwards boost. When slashing forward, any enemies in the immediate vicinity will be dealt damage and be given a bleeding effect. The bleed time depends on how fast the user was moving.
+Ayame's Katana is an extremely powerful movement tool. While it is not the strongest attack-wise, it more than makes up for it with it's ability to make slashing leaps forwards. Right clicking with this katana will multiply the user's horizontal (x and z) velocity by 4 times. This sword will also give a boost to vertical movement depending on how far up or down the player is looking. Looking upwards will give an upwards boost while looking downwards will give a downwards boost. When slashing forward, any enemies in the immediate vicinity will be dealt damage and be given a bleeding effect for 7 seconds.
 
 If Shion's Step Spell is also being held, both it and Ayame's Katana will have decreased effectiveness on their movement abilities, though together they will be slightly more effective than either on their own.
 
@@ -35,7 +35,7 @@ Balance Change / Bugfix History:
   * Slash durability penalty is no longer immune to unbreaking
 * 7.0.0
   * Enemies are no longer damaged throughout the slash, now instead only at the start
-  * Slash damage is no longer affected by user movespeed, only bleed time
+  * Slash damage and bleed duration are no longer affected by user movespeed
 
 ***
 
