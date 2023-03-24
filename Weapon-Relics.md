@@ -237,6 +237,8 @@ Weapon Stats:
 
 Omega's Katana is a powerful post-dragon weapon that can easily cut through condensed waves of enemies. While it doesn't have an active ability, any time a mob is killed with this weapon, nearby mobs take damage equal to 40% of the killed mob's max health.
 
+Obtaining this sword requires purchasing a rune piece from each of the other 5 council pillars and crafting them together with a bottle of dragon's breath to create Omega's Rune (installed like the other council members).
+
 Trivia:
 * This relic was added in 5.0.0
 * The item is not called Omegaα's Katana because Minecraft does not support the 'α' character
@@ -244,6 +246,7 @@ Trivia:
 
 Balance Change / Bugfix History:
 * 7.0.0
+  * Added Dragon's Breath to the requirements for Omega's Rune
   * Reworked Omega's Katana to its current state
   * Reduced attack speed from 1.6 -> 0.7
   * Increased damage 10 -> 11.5
