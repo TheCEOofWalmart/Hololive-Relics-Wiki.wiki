@@ -118,6 +118,7 @@ Balance Change / Bugfix History:
 Weapon Stats:
 * (Melee) Attack: 4.5
 * Attack Speed: 1.6
+* Use Cooldown: 1.5s
 * Ammo: 13
 
 Towa's Pitchfork is a special weapon that only has 13 uses at a time. Hitting an enemy will give it the effect Devil Link for 13 seconds. When a mob with Devil Link is attacked, other mobs with Devil Link will take the same damage, provided they are within 10 blocks of the enemy that got hit. Towa's Pitchfork will never break, instead recovering durability when in the nether or while in a hot biome (Desert or Badlands), though it will recover uses faster in the Nether. This item gains an enchantment glint when it is under the conditions where it can recover durability.
@@ -161,3 +162,30 @@ Balance Change / Bugfix History:
   * Gave "Kris" the unique enchantment 'Curse of Frailty'
 * 7.0.0
   * Anya now only reverts to "Kris" if a player is nearby
+
+***
+
+![Usada Rocket Launcher](https://imgur.com/9NfScUt.png) **-Usada Rocket Launcher (Pekora)-**
+
+Weapon Stats:
+* Use Cooldown: 5s
+* Ammo Type: Usada Rocket
+* Explosion Power: 3 (doesn't destroy tiles)
+
+The Usada Launcher (courtesy of Usada Construction), is a powerful weapon that fires Usada rockets. These explosions are deadly and won't destroy blocks. Hitting direct rockets have insane knockback, meaning they are good for keeping enemies away. The Usada Rocket launcher does not have durability, meaning it will never break.
+
+If you'd like to know the recipe for rockets, here it is:
+
+![Usada Rocket Recipe](https://imgur.com/rl6v0Xe.png)
+
+Trivia:
+* This relic was added in 4.0.0
+* This weapon has the full Usada Construction logo plastered on its side.
+
+Balance Change / Bugfix History:
+* 6.0.0
+  * Increased number of Usada Rockets crafted at a time from 3 -> 8
+
+***
+
+![Kiara's Sword](https://imgur.com/oBgEc6a.png)**-Kiara's Sword-**
