@@ -219,14 +219,23 @@ Balance Change / Bugfix History:
 
 ***
 
-**-Omega's Katana-**
+![Omega's Katana](https://imgur.com/t4q1mZs.png)**-Omega's Katana (Omegaα)-**
+
+Weapon Stats:
+* Attack: 11.5
+* Attack Speed: 0.7
+* Durability: 1320
+* Health Spread on Kill: 40%
+
+Omega's Katana is a powerful post-dragon weapon that can easily cut through condensed waves of enemies. While it doesn't have an active ability, any time a mob is killed with this weapon, nearby mobs take damage equal to 40% of the killed mob's max health.
 
 Trivia:
-* This relic was added in 4.0.0
+* This relic was added in 5.0.0
+* The item is not called Omegaα's Katana because Minecraft does not support the 'α' character
+* In the past, this relic's ability caused the player float up a little ways, being able to then select any mobs in the surrounding area for a short time at the top, before dropping back down and launching all highlighted targets airborne, striking them with lightning and then spiking them back down. This ability was deemed too powerful and was reworked.
 
 Balance Change / Bugfix History:
-* 4.0.0
-  * Gave "Kris" the unique enchantment 'Curse of Frailty'
 * 7.0.0
+  * Reworked Omega's Katana to its current state
   * Reduced attack speed from 1.6 -> 0.7
-  * Increased damage 10 -> 11
+  * Increased damage 10 -> 11.5
