@@ -1,0 +1,3 @@
+Welcome to the official Hololive relics wiki! This mod adds a variety of special items based off of members of Hololive. These relics (as they're called) come in a variety of different forms. All characters that are represented directly or have items representing belong to Cover Corp.
+
+There isn't much to put here. Check out the other pages if you'd like to find out more about specific aspects of the mod.
