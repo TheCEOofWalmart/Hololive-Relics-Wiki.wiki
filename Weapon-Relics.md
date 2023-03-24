@@ -12,7 +12,7 @@ Weapon Stats:
 
 Ayame's Katana is an extremely powerful movement tool. While it is not the strongest attack-wise, it more than makes up for it with it's ability to make slashing leaps forwards. Right clicking with this katana will multiply the user's horizontal (x and z) velocity by 4 times. This sword will also give a boost to vertical movement depending on how far up or down the player is looking. Looking upwards will give an upwards boost while looking downwards will give a downwards boost. When slashing forward, any enemies in the immediate vicinity will be dealt damage and be given a bleeding effect. The bleed time depends on how fast the user was moving.
 
-If Shion's Step Spell is also being held, both it and Ayame's Katana will have decreased effectiveness, though together they will be slightly more effective than either on their own.
+If Shion's Step Spell is also being held, both it and Ayame's Katana will have decreased effectiveness on their movement abilities, though together they will be slightly more effective than either on their own.
 
 Asacoco Rush Bonus: Horizontal velocity multiplier increases from 4 -> 5 times. Vertical boost increases by 20%.
 
