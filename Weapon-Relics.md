@@ -190,3 +190,15 @@ Balance Change / Bugfix History:
 ***
 
 ![Kiara's Sword](https://imgur.com/oBgEc6a.png)**-Kiara's Sword-**
+
+Asacoco Rush Bonus: Max grounded ability range in increased by 50%
+
+Trivia:
+* This relic was added in 4.0.0
+
+Balance Change / Bugfix History:
+* 4.0.0
+  * Gave "Kris" the unique enchantment 'Curse of Frailty'
+* 7.0.0
+  * Removed explosion effect of activated ability when user is under half health
+  * Targets are now given Weakness 2 and Slowness 1 for 5 seconds if the user was under half health
