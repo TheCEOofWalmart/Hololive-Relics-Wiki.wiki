@@ -36,6 +36,8 @@ Balance Change / Bugfix History:
 * 7.0.0
   * Enemies are no longer damaged throughout the slash, now instead only at the start
   * Slash damage and bleed duration are no longer affected by user movespeed
+    * Slash damage is now always 5
+    * Bleed time is now always 7s
 
 ***
 
