@@ -45,5 +45,11 @@ Asacoco Rush Bonus: Crippled effect duration increased from 6 -> 9 seconds.
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
 * This relic used to behave completely differently, requiring continuous hits without being put away to gain increased damage. This effect was removed in 7.0.0 where the relic was reworked to its current iteration.
+* This relic was based upon Suisei's Psychopathic behavior, as well as her signature portrayal of using an axe ever since the original Project Winter stream.
 
 Balance Change / Bugfix History:
+**Note: some of these balance changes refer to an old version of this item.**
+* 3.0.0
+  * Fixed an issue where ramped damage would show as being 4 damage behind what it was actually doing.
+* 7.0.0
+  * Reworked Suisei's Axe to its current form.
