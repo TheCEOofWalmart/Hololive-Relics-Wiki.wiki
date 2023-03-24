@@ -128,6 +128,7 @@ Asacoco Rush Bonus: Increases duration of Devil Link on targets from 13 -> 20 se
 Trivia:
 * This relic was added in 3.0.0
 * This relic is has received the most reworks out of any relic, having 2 full reworks since its addition
+* The original function of this relic set enemies on fire for 13 second on hit, while the second rework changed it to the Devil's Fire effect for 13 seconds on hit, increasing the damage targets under the effect took. The ammo count has remained unchanged since the relic was added.
 
 Balance Change / Bugfix History:
 **Note: some of these balance changes refer to an old version of this item.**
