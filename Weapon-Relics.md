@@ -18,13 +18,17 @@ Trivia:
 * The katana was based upon Ayame's rendition in the original Hololive Alternative teaser
 
 Balance Change / Bugfix History:
+* 1.1.0
+  * Max Durability decreased from 1860 -> 1560
+  * Weapon Damage decreased from 6 -> 5.5
+  * Movement ability durability cost increased from 1 -> 2
 * 3.0.0
   * Vertical velocity is now added based upon head tilt, rather than multiplying current vertical velocity
 * 4.0.0
   * Ayame's katana can now slash past enemies for a short time after activation. Enemies are damaged based upon how fast the user was traveling and get a bleeding effect that lasts longer depending on how fast the user was moving.
 * Pre - 7.0.0
-  * Max Durability Decreased 1560 -> 550
-  * Slash duability penalty is no longer immune to unbreaking
+  * Max Durability decreased from 1560 -> 550
+  * Slash durability penalty is no longer immune to unbreaking
 * 7.0.0
   * Enemies are no longer damaged throughout the slash, now instead only at the start.
   * Slash damage is no longer affected by user movespeed, only bleed time
@@ -40,6 +44,11 @@ Weapon Stats:
 
 Suisei's Axe is a strong support tool that cripples enemies it hits. Enemies hit by the axe are given the Crippled effect for 6 seconds. Attacking an enemy with this effect gives the target Slowness 3 and Weakness 1 for 2.5 seconds. This means the axe is great at helping take out fast enemies, as once they have the Crippled effect from the axe, any hit will make them a much easier target to take down.
 
+This item relies on two crafting recipes. Comet metal shards are obtained from mining the Mysterious Rock in craters, combining 7 into an axehead. Combining the axehead with 2 iron will grant the axe.
+
+![Axe Head Recipe](https://imgur.com/GAEZxJ3.png)
+![Axe Recipe](https://imgur.com/CR6mLwQ.png)
+
 Asacoco Rush Bonus: Crippled effect duration increased from 6 -> 9 seconds.
 
 Trivia:
@@ -51,5 +60,51 @@ Balance Change / Bugfix History:
 **Note: some of these balance changes refer to an old version of this item.**
 * 3.0.0
   * Fixed an issue where ramped damage would show as being 4 damage behind what it was actually doing.
+* 6.1.0
+  * Fixed an issue where the grace period timer to put the axe back in the main hand to avoid losing damage bonus wouldn't reset
 * 7.0.0
   * Reworked Suisei's Axe to its current form.
+
+***
+
+![Calliope's Scythe](https://imgur.com/T3O97nb.png) **-Calliope's Scythe-**
+
+Weapon Stats:
+* Attack: 9
+* Attack (Phantom Form): 5
+* Attack Speed: 1.2
+* Durability: 1000
+
+Calliope's Scythe is a strong weapon that can be very powerful when you know how to use it. Killing enemies with this weapon harvests their souls, up to 30 max. At the cost of 15 souls, you can become invisible and intangible for 10 seconds, becoming faster and jumping higher during the duration. Calliope's scythe itself will be replaced by a phantom form of itself during this time, dealing much less damage, but allowing you to attack while intangible. Swapping off of the phantom scythe will end this ability early.
+
+When found in the world, Calliope's scythe needs a special item to become obtainable. You must craft the Soul Dagger (see next relic entry) and kill 50 mobs with it to unseal Calliope's Scythe.
+
+Trivia:
+* This relic was added in 2.0.0
+
+Balance Change / Bugfix History:
+* 3.1.0
+  * Increased the maximum amount of souls Calliope's Scythe can hold from 15 -> 30
+* 7.0.0
+  * Reduced the attack damage in the phantom form from 7 -> 5
+
+***
+
+![Soul Dagger](https://imgur.com/Wts5eIn.png) **-Soul Dagger-**
+
+Weapon Stats:
+* Attack: 4.5
+* Attack Speed: 1.8
+* Durability: 195
+
+This weapon is not a relic, rather, it is used to obtain Calliope's Scythe. This weapon tracks how many kills you've gotten with it, even past the normal 50. Right click to check the dagger's soul count. This weapon will gain an enchantment glint when you have reached 50 souls, or are in creative mode.
+
+![Dagger Recipe](https://imgur.com/0N9JltK.png)
+
+Balance Change / Bugfix History:
+* 3.0.0
+  * Right clicking to check soul count now shows in the action bar rather than the chat
+* 7.0.0
+  * Reduced durability from 2000 -> 195
+  * Reduced damage from 5 -> 4.5
+  * Replaced the dragon's breath in the dagger's recipe with an amethyst shard
