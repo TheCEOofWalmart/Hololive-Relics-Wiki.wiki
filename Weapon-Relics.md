@@ -205,7 +205,7 @@ Weapon Stats:
 * Ability Cooldown (Grounded): 30s
 * Ability Cooldown (Elytra): 10s + 2.5s per continuous use
 
-Kiara's Sword is a great weapon for offense, giving you an area of effect ability when right clicked. After a few seconds of being slowed, the user will then let out a burst of flames, igniting any targets in the area. The area of effect and burn duration increases as the user's health decreases. if the user was under half health, anything in the area will be given Slowness 2 and Weakness 1 for 5 seconds. This ability has a 30 second cooldown and can be cancelled by swapping off of the sword, though this inflicts a 5 second cooldown before the ability can be started again.
+Kiara's Sword is a great weapon for offense, giving you an area of effect ability when right clicked. After a few seconds of being slowed, the user will then let out a burst of flames, igniting any targets in the area. The area of effect and burn duration increases as the user's health decreases. if the user was under half health, anything in the area will be given Slowness 2 and Weakness 1 for 5 seconds. This ability has a 30 second cooldown and can be cancelled by swapping off of the sword, though this inflicts a 4 second cooldown before the ability can be started again.
 
 Kiara's Sword can also be used while elytra flying, giving the player a boost, multiplying their current horizontal velocity by a small amount and giving them a little bit of extra height. This ability starts with a 10 second cooldown, but the cooldown increases by 2.5 seconds for each use and the boost it gives weakens. These downsides will reset when the user finally lands on the ground again.
 
@@ -219,6 +219,8 @@ Trivia:
 Balance Change / Bugfix History:
 * 4.0.0
   * Gave "Kris" the unique enchantment 'Curse of Frailty'
+* Pre - 7.0.0
+  * Reduced cooldown upon cancelling ability from 10s -> 4s
 * 7.0.0
   * Removed explosion effect of activated ability when user is under half health
   * Targets are now given Weakness 2 and Slowness 1 for 5 seconds if the user was under half health
@@ -245,3 +247,5 @@ Balance Change / Bugfix History:
   * Reworked Omega's Katana to its current state
   * Reduced attack speed from 1.6 -> 0.7
   * Increased damage 10 -> 11.5
+
+***
