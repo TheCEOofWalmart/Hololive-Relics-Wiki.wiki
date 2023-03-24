@@ -200,7 +200,10 @@ Weapon Stats:
 * Attack: 7
 * Attack Speed: 1.7
 * Durability: 502
-* Ability Cooldown (Grounded): 
+* Ability Cooldown (Grounded): 30s
+* Ability Cooldown (Elytra): 10s + 2.5s per continuous use
+
+Kiara's sword is a great weapon for offense, giving you an area of effect ability when right clicked. 
 
 Asacoco Rush Bonus: Max grounded ability range in increased by 50%
 
