@@ -193,7 +193,7 @@ Trivia:
 Balance Change / Bugfix History:
 * 6.0.0
   * Increased number of Usada Rockets crafted at a time from 3 -> 8
-    * Replaced three of the iron ingots 
+    * Replaced three of the iron ingots with iron nuggets
 * 7.0.0
   * Reduced number of Usada Rockets crafted at a time from 8 -> 5
 
