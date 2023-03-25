@@ -15,6 +15,8 @@ The halo requires 4 halo shards to craft.
 
 ![Halo Recipe](https://imgur.com/N1SMwRU.png)
 
+Asacoco Rush Bonus: Time to reach max fallspeed reduction is shortened and fall slower than normal
+
 Trivia:
 * This is one of the five relics that have been in the mod since 1.0.0
 
@@ -44,7 +46,7 @@ Trivia:
 
 Balance Change / Bugfix History:
 * 3.0.0
-  * Asacoco Rush activated ability now consumes 45 durability.
+  * Asacoco Rush activated ability now consumes 45 durability
 * 4.0.0
   * Removed knockback resistance and armor toughness
   * Increased armor from 3 -> 4
@@ -56,5 +58,29 @@ Balance Change / Bugfix History:
   * Decreased durability penalty of Asacoco Rush ability from 45 -> 28
   * Changed durability damage from Asacoco Rush ability to be 28 sperate instances of 1 damage
     * This means getting the chance of unbreaking stopping durability loss will no longer prevent all 28 damage, but will consistently stop a fraction of the damage
+
+***
+
+![Luna's Crown](https://imgur.com/XxGouIG.png) **-Luna's Crown-**
+
+Armor Stats:
+* Armor: 3
+* Durability: 297
+* Armor Slot: Helmet
+
+Luna's crown is a great support relic that has a 33% chance to grant 20% more hunger and 1 extra saturation on anything eaten. This chance increases to 75% on anything considered to be a sweet (cookies, berries, pumpkin pie). Cakes have a 100% chance of doubling their normal hunger given per slice. This ability costs 3 durability.
+
+Asacoco Rush Bonus: Makes passive ability activate 100% of the time
+
+Trivia:
+* This relic was added in 4.0.0
+
+Balance Change / Bugfix History:
+* 5.0.0
+  * Fixed an issue that made Luna's crown not give additional hunger on sweets
+  * Increased chances of additional hunger from 25% normally and 50% with sweets to 33% normally and 75% with sweets
+  * Luna's crown now works with cake and has a 100% chance of rewarding additional hunger and saturation
+* 7.0.0
+  * Changed ability durability cost from 1 instance of 3 damage to 3 instances of 1 damage.
 
 ***
