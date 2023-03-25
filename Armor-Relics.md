@@ -84,3 +84,22 @@ Balance Change / Bugfix History:
   * Changed ability durability cost from 1 instance of 3 damage to 3 instances of 1 damage.
 
 ***
+
+![Botan's Tactical Goggles](https://imgur.com/gSe9n3M.png) **-Botan's Tactical Goggles-**
+
+Armor Stats:
+* Armor: 2
+* Durability: 275
+* Armor Slot: Helmet
+* Given Buff: Night Vision
+
+Botan's Tactical Goggles is a relic meant for exploring dark areas. It grants the wearer night vision (as well as a green screen tint), making exploring dark areas much easier.
+
+Trivia:
+* This relic was added in 6.0.0
+* This is one of the only relics to never have been changed whatsoever.
+
+Balance Change / Bugfix History:
+* None
+
+***
