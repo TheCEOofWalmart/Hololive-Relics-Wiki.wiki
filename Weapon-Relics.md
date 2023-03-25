@@ -220,8 +220,6 @@ Trivia:
 * This relic was added in 4.0.0
 
 Balance Change / Bugfix History:
-* 4.0.0
-  * Gave "Kris" the unique enchantment 'Curse of Frailty'
 * Pre - 7.0.0
   * Reduced cooldown upon cancelling ability from 10s -> 4s
 * 7.0.0
