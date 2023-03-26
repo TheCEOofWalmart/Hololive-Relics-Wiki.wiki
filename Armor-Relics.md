@@ -103,3 +103,41 @@ Balance Change / Bugfix History:
 * None
 
 ***
+
+![Iroha's Sheath](https://imgur.com/MK7Fl8f.png) **-Iroha's Sheath (Base Form)-**
+
+Armor Stats:
+* Armor: 1
+* Durability: 375
+* Armor Slot: Leggings
+
+Iroha's sheath is a powerful relic that trades protection for powerful offence. If the wearer is holding a sword and begins holding down the leggings relic keybind, they will gain slowness 2 and begin charging up a meter. This meter charges up at its fastest speed while sneaking and at 1/4 speed if not sneaking. Jumping or sprinting will decrease the meter. Once the button is released, a powerful slash will be done in front of the user with the sword they used. This attack will use up to 6% of the chosen sword's max durability, damaging the tool by that amount and then adding extra damage to the slash's base damage based upon that taken durability. Swapping off of a sword at any time while holding down the keybind will cancel the charge. Releasing the key before full charge will deal damage and take durability equal to the % of the charge (50% charge will do 50% damage and only take 3% durability).
+
+The exact calculation of this damage is as follows: ( Charge % * ( 16 + round( 6% of Weapon's durability / 15 )))
+
+Trivia:
+* This relic was added in 7.0.0
+* The idea for this weapon was based upon the typical trope of charging up powerful attacks with katanas, such as Iroha's
+* While Iroha's sheath is normally on her back, the player wears it on their hip to be easily accessible for quick slashes, such as with popular characters like Jetstream Sam (though without his iconic trigger release)
+
+Balance Change / Bugfix History:
+* None
+
+***
+![Iroha's Sheath](https://imgur.com/CuNqTOo.png) **-Iroha's Sheath (Complete Form)-**
+
+Armor Stats:
+* Armor: 2
+* Durability: 375
+* Armor Slot: Leggings
+
+Being finally recombined with Iroha's Katana, her sheath becomes an exponentially stronger weapon. The charge mechanic is the exact same as with the base sheath, except the player's hand must be empty (also meaning there will be no weapon for durability to be taken from). Rather than a cross slash in front of the user, this attack will now deal damage in the entire area around the user as they quickly slice with Iroha's Katana before sheathing it again. This has a large area of affect and will always do 24 damage. In return for losing the armor leggings normally give you by the time this relic can be obtained, it no longer has a durability cost, instead using Iroha's sword for it, which will always be at full durability for this attack.
+
+Iroha's sword cannot be removed from the sheath once this relic is crafted, meaning another will have to be found if you'd like to use either relic on their own.
+
+Trivia:
+* This relic was added in 7.0.0
+* The specific idea for this relic was based off of Vergil's Yamato in Devil May Cry 5, though without all of the flashiness (in order to maximize gameplay utility).
+
+Balance Change / Bugfix History:
+* None
