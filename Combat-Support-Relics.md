@@ -6,7 +6,7 @@ This is a list of relics that aren't directly weapons, but have direct uses in c
 
 Relic Stats:
 * Uses: 5
-* Cooldown: 
+* Cooldown: 5s
 
 Using the Chaos Pulsar will fire off an extremely fast projectile. If this projectile hits a target, it will be inflicted with the Chaos debuff for 10 seconds. Any time an entity with Chaos is attacked, it will give other nearby entities the Chaos effect for 8 seconds. For nearby entities that already had the Chaos effect, they will instead take damage equal to 1/3 of the main target's damage and have the duration of their Chaos effect extended by 3 seconds.
 
